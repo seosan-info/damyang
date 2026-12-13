@@ -1,0 +1,17 @@
+{
+  "name": "담양 생활정보",
+  "short_name": "담양 생활정보",
+  "description": "담양군 농어촌버스 첫차·막차와 시외버스, 문 연 병원·약국, 죽녹원·관방제림 아이랑 갈 만한 곳·축제·공연·5일장까지 한 장에.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f2",
+  "theme_color": "#1f6b52",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
